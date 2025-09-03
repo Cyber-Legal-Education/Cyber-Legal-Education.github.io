@@ -1,0 +1,8 @@
+title: Test
+description: Test
+theme: minima
+url: "https://Cyber-Legal-Education.github.io"
+
+# Optional: pages to show in the top menu
+header_pages:
+  - about.md
